@@ -2,7 +2,7 @@
     {
         "title": "SIGUIENDO A PARAGUAY",
         "subtitle": "MUNDIAL 2026 - USA",
-        "img": ".\/imagenes\/paraguay.jpg",
+        "img": ".\\/imagenes\\/paraguay.jpg",
         "url": "paquete-paraguay2026.php",
         "vip": false,
         "destacado": 0,
@@ -16,7 +16,7 @@
     {
         "title": "SIGUIENDO A URUGUAY",
         "subtitle": "MUNDIAL 2026 - USA & MÉXICO",
-        "img": ".\/imagenes\/uruguay.jpg",
+        "img": ".\\/imagenes\\/uruguay.jpg",
         "url": "paquete-uruguay2026.php",
         "vip": false,
         "destacado": 0,
@@ -30,7 +30,7 @@
     {
         "title": "SIGUIENDO A ARGENTINA",
         "subtitle": "MUNDIAL 2026 - USA",
-        "img": ".\/imagenes\/argentina.jpg",
+        "img": ".\\/imagenes\\/argentina.jpg",
         "url": "paquete-argentina2026.php",
         "vip": true,
         "destacado": 0,
@@ -44,7 +44,7 @@
     {
         "title": "BOCA JUNIORS DE LOCAL",
         "subtitle": "LA BOMBONERA — CLAUSURA 2026",
-        "img": ".\/imagenes\/bocajuniors.webp",
+        "img": ".\\/imagenes\\/bocajuniors.webp",
         "url": "paquete-boca2026.php",
         "vip": false,
         "destacado": 0,
@@ -58,7 +58,7 @@
     {
         "title": "RIVER PLATE DE LOCAL",
         "subtitle": "EL MONUMENTAL — CLAUSURA 2026",
-        "img": ".\/imagenes\/riverplate.jpg",
+        "img": ".\\/imagenes\\/riverplate.jpg",
         "url": "paquete-river2026.php",
         "vip": false,
         "destacado": 0,
@@ -72,7 +72,7 @@
     {
         "title": "FINAL COPA LIBERTADORES",
         "subtitle": "ESTADIO CENTENARIO — NOV 2026",
-        "img": ".\/imagenes\/copalibertadores.jpg",
+        "img": ".\\/imagenes\\/copalibertadores.jpg",
         "url": "paquete-libertadores2026.php",
         "vip": false,
         "destacado": 0,
@@ -86,7 +86,7 @@
     {
         "title": "LOS PUMAS VS SUDÁFRICA",
         "subtitle": "NATIONS CHAMPIONSHIP — AGO 2026",
-        "img": ".\/imagenes\/pumassudafrica.png",
+        "img": ".\\/imagenes\\/pumassudafrica.png",
         "url": "paquete-pumas2026.php",
         "vip": true,
         "destacado": 0,
@@ -100,7 +100,7 @@
     {
         "title": "MARIAH CAREY EN SÃO PAULO",
         "subtitle": "NUBANK PARK — NOV 2026",
-        "img": ".\/imagenes\/mariahcarey.jpg",
+        "img": ".\\/imagenes\\/mariahcarey.jpg",
         "url": "paquete-mariah2026.php",
         "vip": true,
         "destacado": 0,
@@ -114,7 +114,7 @@
     {
         "title": "SUPER BOWL LXI",
         "subtitle": "SOFI STADIUM — LOS ÁNGELES FEB 2027",
-        "img": ".\/imagenes\/superbowllxi.avif",
+        "img": ".\\/imagenes\\/superbowllxi.avif",
         "url": "paquete-superbowl2027.php",
         "vip": true,
         "destacado": 0,
@@ -128,7 +128,7 @@
     {
         "title": "BRUNO MARS EUROPA",
         "subtitle": "PARÍS · MADRID · ÁMSTERDAM — 2026",
-        "img": ".\/imagenes\/brunomars1.webp",
+        "img": ".\\/imagenes\\/brunomars1.webp",
         "url": "paquete-brunomars2026.php",
         "vip": false,
         "destacado": 0,
@@ -142,7 +142,7 @@
     {
         "title": "ARJONA EN ARGENTINA",
         "subtitle": "BUENOS AIRES - JULIO 2026",
-        "img": ".\/imagenes\/arjona.webp",
+        "img": ".\\/imagenes\\/arjona.webp",
         "url": "paquete-arjona.php",
         "vip": true,
         "destacado": 0,
@@ -156,7 +156,7 @@
     {
         "title": "WEC INTERLAGOS SÃO PAULO",
         "subtitle": "WORLD ENDURANCE CHAMPIONSHIP — JUL 2026",
-        "img": ".\/imagenes\/endurancesao.jpg",
+        "img": ".\\/imagenes\\/endurancesao.jpg",
         "url": "paquete-wec-sao2026.php",
         "vip": false,
         "destacado": 0,
@@ -170,7 +170,7 @@
     {
         "title": "UFC McGREGOR VS HOLLOWAY",
         "subtitle": "T-MOBILE ARENA — LAS VEGAS JUL 2026",
-        "img": ".\/imagenes\/ufc2.png",
+        "img": ".\\/imagenes\\/ufc2.png",
         "url": "paquete-ufc-mcgregor2026.php",
         "vip": false,
         "destacado": 0,
@@ -184,7 +184,7 @@
     {
         "title": "WIMBLEDON - UK",
         "subtitle": "JUNIO 2026",
-        "img": ".\/imagenes\/wimbledon.webp",
+        "img": ".\\/imagenes\\/wimbledon.webp",
         "url": "paquete-wimbledon.php",
         "vip": true,
         "destacado": 0,
@@ -198,7 +198,7 @@
     {
         "title": "COPA DEL MUNDO",
         "subtitle": "ESTADOS UNIDOS 2026",
-        "img": "imagenes\/mundial2026.jpg",
+        "img": "imagenes\\/mundial2026.jpg",
         "url": "paquete-copa-del-mundo.php",
         "vip": true,
         "destacado": 1,
@@ -212,7 +212,7 @@
     {
         "title": "TOMORROWLAND BELGICA",
         "subtitle": "2026",
-        "img": "imagenes\/tomorrow2.avif",
+        "img": "imagenes\\/tomorrow2.avif",
         "url": "paquete-tomorrowland-belgica.php",
         "vip": true,
         "destacado": 0,
@@ -226,7 +226,7 @@
     {
         "title": "HARRY STYLES",
         "subtitle": "BRASIL 2026",
-        "img": ".\/imagenes\/harrystylescard.jpg",
+        "img": ".\\/imagenes\\/harrystylescard.jpg",
         "url": "paquete-harry-styles.php",
         "vip": true,
         "destacado": 0,
@@ -240,7 +240,7 @@
     {
         "title": "TOUR DE FRANCE",
         "subtitle": "JULIO 2026",
-        "img": ".\/imagenes\/tourdefrance.jpg",
+        "img": ".\\/imagenes\\/tourdefrance.jpg",
         "url": "paquete-tourdefrance.php",
         "vip": true,
         "destacado": 0,
@@ -254,7 +254,7 @@
     {
         "title": "TOMORROWLAND + F1 BÉLGICA (DUAL EXPERIENCE)",
         "subtitle": "JULIO 2026 - BRUSELAS",
-        "img": ".\/imagenes\/baner-dual.png",
+        "img": ".\\/imagenes\\/baner-dual.png",
         "url": "paquete-tomorrowland-f1.php",
         "vip": true,
         "destacado": 5,
@@ -268,7 +268,7 @@
     {
         "title": "XUXA - BRASIL",
         "subtitle": "SAO PAULO - JULIO 2026",
-        "img": ".\/imagenes\/xuxacard.jpg",
+        "img": ".\\/imagenes\\/xuxacard.jpg",
         "url": "paquete-xuxa.php",
         "vip": true,
         "destacado": 2,
@@ -282,7 +282,7 @@
     {
         "title": "ROSALIA ARGENTINA",
         "subtitle": "BUENOS AIRES - AGOSTO 2026",
-        "img": ".\/imagenes\/rosalialux.webp",
+        "img": ".\\/imagenes\\/rosalialux.webp",
         "url": "paquete-rosalia.php",
         "vip": true,
         "destacado": 6,
@@ -296,7 +296,7 @@
     {
         "title": "ROSALIA - BRASIL",
         "subtitle": "RIO DE JANEIRO - AGOSTO 2026",
-        "img": ".\/imagenes\/rosaliacard.jpg",
+        "img": ".\\/imagenes\\/rosaliacard.jpg",
         "url": "paquete-rosaliabr.php",
         "vip": true,
         "destacado": 0,
@@ -310,7 +310,7 @@
     {
         "title": "RUBEN BLADES EN ARGENTINA",
         "subtitle": "BUENOS AIRES - AGOSTO 2026",
-        "img": ".\/imagenes\/rubenblades.webp",
+        "img": ".\\/imagenes\\/rubenblades.webp",
         "url": "paquete-rubenblades.php",
         "vip": true,
         "destacado": 0,
@@ -324,7 +324,7 @@
     {
         "title": "WRC - RALY DEL PARAGUAY",
         "subtitle": "ENCARNACIÓN - AGOSTO 2026",
-        "img": ".\/imagenes\/rallyparaguay.jpg",
+        "img": ".\\/imagenes\\/rallyparaguay.jpg",
         "url": "paquete-rallyparaguay.php",
         "vip": false,
         "destacado": 0,
@@ -338,7 +338,7 @@
     {
         "title": "MAROON 5 EN ARGENTINA",
         "subtitle": "BUENOS AIRES - SEPTIEMBRE 2026",
-        "img": ".\/imagenes\/maroon5.jpg",
+        "img": ".\\/imagenes\\/maroon5.jpg",
         "url": "paquete-maroon5.php",
         "vip": true,
         "destacado": 0,
@@ -352,7 +352,7 @@
     {
         "title": "FINALES US OPEN",
         "subtitle": "NEW YORK - SEPT 2026",
-        "img": ".\/imagenes\/usopen.jpg",
+        "img": ".\\/imagenes\\/usopen.jpg",
         "url": "paquete-usopen.php",
         "vip": true,
         "destacado": 0,
@@ -366,7 +366,7 @@
     {
         "title": "ROCK IN RIO BRASIL",
         "subtitle": "RIO DE JANEIRO 2026",
-        "img": ".\/imagenes\/rockriocard.jpg",
+        "img": ".\\/imagenes\\/rockriocard.jpg",
         "url": "paquete-rockrio.php",
         "vip": true,
         "destacado": 0,
@@ -380,7 +380,7 @@
     {
         "title": "WRC RALLY CHILE BIOBÍO",
         "subtitle": "REGIÓN DEL BIOBÍO - SEP 2026",
-        "img": ".\/imagenes\/wrcchile.jpg",
+        "img": ".\\/imagenes\\/wrcchile.jpg",
         "url": "paquete-wrcchile2026.php",
         "vip": true,
         "destacado": 0,
@@ -394,7 +394,7 @@
     {
         "title": "STRAY KIDS EN BUENOS AIRES",
         "subtitle": "HIPÓDROMO DE SAN ISIDRO - SEP 2026",
-        "img": ".\/imagenes\/skraykids.jpg",
+        "img": ".\\/imagenes\\/skraykids.jpg",
         "url": "paquete-straykids2026.php",
         "vip": false,
         "destacado": 0,
@@ -408,7 +408,7 @@
     {
         "title": "NFL - Dallas Cowboys vs TBD",
         "subtitle": "SEPTIEMBRE 2026 - RIO",
-        "img": ".\/imagenes\/nflrio.jpg",
+        "img": ".\\/imagenes\\/nflrio.jpg",
         "url": "paquete-nfl.php",
         "vip": true,
         "destacado": 0,
@@ -422,7 +422,7 @@
     {
         "title": "ROBBIE WILLIAMS - CHILE",
         "subtitle": "SANTIAGO - SEPTIEMBRE 2026",
-        "img": ".\/imagenes\/card-robbie-scl.jpg",
+        "img": ".\\/imagenes\\/card-robbie-scl.jpg",
         "url": "paquete-robbie-williams-scl.php",
         "vip": true,
         "destacado": 0,
@@ -436,7 +436,7 @@
     {
         "title": "CARLOS BAUTE EN BUENOS AIRES",
         "subtitle": "TEATRO ÓPERA — OCT 2026",
-        "img": ".\/imagenes\/bannerbaute.webp",
+        "img": ".\\/imagenes\\/bannerbaute.webp",
         "url": "paquete-baute2026.php",
         "vip": false,
         "destacado": 0,
@@ -450,7 +450,7 @@
     {
         "title": "MARATON DE VIÑA DEL MAR",
         "subtitle": "OCTUBRE 2026 - CHILE",
-        "img": ".\/imagenes\/maratonvina.jpg",
+        "img": ".\\/imagenes\\/maratonvina.jpg",
         "url": "paquete-maraton-vina.php",
         "vip": false,
         "destacado": 3,
@@ -464,7 +464,7 @@
     {
         "title": "CIRO Y LOS PERSAS EN BUENOS AIRES",
         "subtitle": "ESTADIO MARADONA — OCT 2026",
-        "img": ".\/imagenes\/cirobanner.jpg",
+        "img": ".\\/imagenes\\/cirobanner.jpg",
         "url": "paquete-ciro2026.php",
         "vip": false,
         "destacado": 0,
@@ -478,7 +478,7 @@
     {
         "title": "IRON MAIDEN - BRASIL",
         "subtitle": "SAO PAULO - OCTUBRE 2026",
-        "img": ".\/imagenes\/ironmaidencard.webp",
+        "img": ".\\/imagenes\\/ironmaidencard.webp",
         "url": "paquete-ironmaiden-br.php",
         "vip": true,
         "destacado": 0,
@@ -492,7 +492,7 @@
     {
         "title": "BTS SUDAMERICA",
         "subtitle": "BRASIL-ARGENTINA-CHILE 2026",
-        "img": ".\/imagenes\/cardbts.webp",
+        "img": ".\\/imagenes\\/cardbts.webp",
         "url": "paquete-bts.php",
         "vip": true,
         "destacado": 4,
@@ -506,7 +506,7 @@
     {
         "title": "BOCA JUNIORS VS RIVER PLATE",
         "subtitle": "BUENOS AIRES - NOV 2026",
-        "img": ".\/imagenes\/bocariver.webp",
+        "img": ".\\/imagenes\\/bocariver.webp",
         "url": "paquete-boca-river.php",
         "vip": false,
         "destacado": 0,
@@ -520,7 +520,7 @@
     {
         "title": "IRON MAIDEN - CHILE",
         "subtitle": "SANTIAGO - OCTUBRE 2026",
-        "img": ".\/imagenes\/card-maiden.avif",
+        "img": ".\\/imagenes\\/card-maiden.avif",
         "url": "paquete-ironmaiden-scl.php",
         "vip": true,
         "destacado": 0,
@@ -534,7 +534,7 @@
     {
         "title": "NATION CHAMPIONSHIP - LOS PUMAS",
         "subtitle": "NOVIEMBRE 2026",
-        "img": ".\/imagenes\/nations-championship.webp",
+        "img": ".\\/imagenes\\/nations-championship.webp",
         "url": "paquete-pumas.php",
         "vip": true,
         "destacado": 0,
@@ -548,7 +548,7 @@
     {
         "title": "ED SHEERAN LOOP TOUR",
         "subtitle": "CHILE - NOVIEMBRE 2026",
-        "img": ".\/imagenes\/edsheeran.jpg",
+        "img": ".\\/imagenes\\/edsheeran.jpg",
         "url": "paquete-edsheeran.php",
         "vip": false,
         "destacado": 0,
@@ -562,7 +562,7 @@
     {
         "title": "ENHYPEN - BRASIL",
         "subtitle": "SAO PAULO - 2026",
-        "img": ".\/imagenes\/enhypen-members-discovered_78383b.webp",
+        "img": ".\\/imagenes\\/enhypen-members-discovered_78383b.webp",
         "url": "paquete-enhypen.php",
         "vip": true,
         "destacado": 0,
@@ -576,7 +576,7 @@
     {
         "title": "FORMULA 1",
         "subtitle": "2026 - CALENDARIO COMPLETO",
-        "img": "imagenes\/formula1portada.jpg",
+        "img": "imagenes\\/formula1portada.jpg",
         "url": "formula1.php",
         "vip": true,
         "destacado": 0,
@@ -590,7 +590,7 @@
     {
         "title": "MOTO GP",
         "subtitle": "CALENDARIO 2026",
-        "img": ".\/imagenes\/motogpcard.webp",
+        "img": ".\\/imagenes\\/motogpcard.webp",
         "url": "paquete-motogp.php",
         "vip": true,
         "destacado": 0,
@@ -604,7 +604,7 @@
     {
         "title": "TCR SOUTH AMERICA",
         "subtitle": "2026 - OPERADOR OFICIAL",
-        "img": ".\/imagenes\/tcrcard.webp",
+        "img": ".\\/imagenes\\/tcrcard.webp",
         "url": "paquete-tcr.php",
         "vip": false,
         "destacado": 0,
@@ -618,7 +618,7 @@
     {
         "title": "RUSH EN CHILE",
         "subtitle": "FIFTY SOMETHING — ENERO 2027",
-        "img": ".\/imagenes\/rush.webp",
+        "img": ".\\/imagenes\\/rush.webp",
         "url": "paquete-rush2027.php",
         "vip": false,
         "destacado": 0,
@@ -632,7 +632,7 @@
     {
         "title": "KAROL G - TROPITOUR",
         "subtitle": "SANTIAGO, CHILE - ENERO 2027",
-        "img": ".\/imagenes\/karolg.webp",
+        "img": ".\\/imagenes\\/karolg.webp",
         "url": "paquete-karolgscl.php",
         "vip": false,
         "destacado": 0,
@@ -646,7 +646,7 @@
     {
         "title": "FORMULA 1 SEASON 2027",
         "subtitle": "GRAN PREMIO DE MIAMI Y MÁS",
-        "img": ".\/imagenes\/f12027.webp",
+        "img": ".\\/imagenes\\/f12027.webp",
         "url": "paquete-f12027.php",
         "vip": false,
         "destacado": 0,

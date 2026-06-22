@@ -318,7 +318,10 @@ const initSortable = () => {
 
 const getImageUrl = (path) => {
   if (!path) return '';
-  // Corta la ruta por cualquier tipo de barra y se queda solo con el nombre (ej: "paraguay.jpg")
+  // Si la imagen ya es un link externo, la mostramos directo
+  if (path.startsWith('http')) return path;
+  
+  // Si es un archivo local, armamos la ruta como antes
   const filename = path.split(/[\/\\]/).pop();
   return IMG_BASE_PATH + filename;
 };
